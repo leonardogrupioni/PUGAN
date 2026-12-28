@@ -1,0 +1,43 @@
+{
+  "table": [
+    {
+      "arm": "flux_ctx",
+      "enabled": true,
+      "target": 220,
+      "generated": 220,
+      "normalised": 220,
+      "missing": 0,
+      "gave_up": 0
+    },
+    {
+      "arm": "flux_ctxq",
+      "enabled": true,
+      "target": 220,
+      "generated": 220,
+      "normalised": 220,
+      "missing": 0,
+      "gave_up": 0
+    },
+    {
+      "arm": "gemini_ctx",
+      "enabled": true,
+      "target": 220,
+      "generated": 220,
+      "normalised": 220,
+      "missing": 0,
+      "gave_up": 0
+    },
+    {
+      "arm": "gemini_ctxq",
+      "enabled": true,
+      "target": 220,
+      "generated": 220,
+      "normalised": 220,
+      "missing": 0,
+      "gave_up": 0
+    }
+  ],
+  "gemini_missing": 0,
+  "flux_missing": 0,
+  "checked_at": "2026-11-22 21:44:47"
+}

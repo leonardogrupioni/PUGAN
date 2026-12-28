@@ -1,0 +1,12 @@
+{
+  "views": 24,
+  "seeds": 10,
+  "epochs": [
+    12,
+    360
+  ],
+  "n_boot": 1000,
+  "seed": 42,
+  "device": "mps",
+  "torch": "2.16.0"
+}

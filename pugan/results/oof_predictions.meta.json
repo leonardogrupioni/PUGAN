@@ -1,0 +1,19 @@
+{
+  "arch": "efficientnet_v2_s",
+  "pretrained": true,
+  "frozen": true,
+  "input": 224,
+  "epochs": 12,
+  "batch": 32,
+  "lr": 0.0003,
+  "seed": 42,
+  "n_folds": 5,
+  "images": "normalized_v2",
+  "arms": [
+    "flux_ctx",
+    "flux_ctxq",
+    "gemini_ctx",
+    "gemini_ctxq"
+  ],
+  "photos": "7374b29e965d98afe71b818b719f24c7"
+}

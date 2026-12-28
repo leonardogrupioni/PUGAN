@@ -1,0 +1,44 @@
+{
+  "flux_ctx": {
+    "images": 220,
+    "without_log_entry": [],
+    "logged_without_model_or_date": 41,
+    "asked_for_low_resolution": 0,
+    "asked_for_high_resolution": 0
+  },
+  "flux_ctxq": {
+    "images": 220,
+    "without_log_entry": [],
+    "logged_without_model_or_date": 41,
+    "asked_for_low_resolution": 194,
+    "asked_for_high_resolution": 6
+  },
+  "gemini_ctx": {
+    "images": 220,
+    "without_log_entry": [
+      "WhatsApp_Image_2026-04-23_at_19.09.26.jpeg",
+      "WhatsApp_Image_2026-04-23_at_19.09.26_1.jpeg",
+      "WhatsApp_Image_2026-04-23_at_19.09.27.jpeg",
+      "WhatsApp_Image_2026-04-23_at_19.09.27_3.jpeg",
+      "WhatsApp_Image_2026-04-23_at_19.09.27_4.jpeg",
+      "WhatsApp_Image_2026-04-23_at_19.09.28.jpeg",
+      "WhatsApp_Image_2026-04-23_at_19.09.28_1.jpeg"
+    ],
+    "logged_without_model_or_date": 41,
+    "asked_for_low_resolution": 0,
+    "asked_for_high_resolution": 0
+  },
+  "gemini_ctxq": {
+    "images": 220,
+    "without_log_entry": [
+      "n02110958_5621.jpg",
+      "n02110958_5788.jpg",
+      "n02110958_5834.jpg",
+      "n02110958_589.jpg",
+      "n02110958_5912.jpg"
+    ],
+    "logged_without_model_or_date": 41,
+    "asked_for_low_resolution": 194,
+    "asked_for_high_resolution": 6
+  }
+}

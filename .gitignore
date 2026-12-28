@@ -1,0 +1,18 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+*.zip
+
+# Images that are not distributed. See the README.
+pugan/real_images/
+pugan/fakes_raw/
+pugan/normalized/
+pugan/normalized_v2/real/n02110958_*
+
+# Files created by the notebook and the scripts
+pugan/results/feature_bank.pt
+build/
+figs/

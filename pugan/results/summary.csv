@@ -1,0 +1,5 @@
+arm,acc_mean,acc_std,auc_mean,auc_std,acc_stanford,acc_amora,clip_baseline_auc,leakage_probe_auc
+flux_ctx,0.934,0.026,0.982,0.009,0.935,0.925,1.0,0.838
+flux_ctxq,0.941,0.012,0.988,0.006,0.95,0.85,1.0,0.852
+gemini_ctx,0.83,0.036,0.92,0.019,0.838,0.75,1.0,0.752
+gemini_ctxq,0.807,0.045,0.88,0.041,0.807,0.8,0.997,0.59
