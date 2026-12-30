@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or the dataset, please cite it as below."
+type: software
+title: "PUGAN: A Controlled-Pair Protocol for AI-Generated Image Detection Under Format and Content Confounds"
+authors:
+  - family-names: Almeida
+    name-particle: de
+    given-names: Felipe Valencia
+    orcid: "https://orcid.org/0000-0003-2031-6443"
+  - family-names: Grupioni
+    given-names: Leonardo Fajardo
+    orcid: "https://orcid.org/0009-0006-1813-5730"
+  - family-names: Souza
+    name-particle: de
+    given-names: Luís Augusto Coelho
+    orcid: "https://orcid.org/0009-0002-1015-580X"
+  - family-names: Mansilla
+    given-names: Lucy Alsina Choque
+    orcid: "https://orcid.org/0000-0001-9612-9244"
+repository-code: "https://github.com/leonardogrupioni/PUGAN"
+license: MIT
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25728781
+    description: Original synthetic images and photos of Amora

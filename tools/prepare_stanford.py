@@ -1,9 +1,9 @@
 """Recreate the 200 normalised Stanford Dogs photos, which are not distributed with this repository.
 
-    python tools/prepare_stanford.py IMAGES_DIR
+    python tools/prepare_stanford.py [IMAGES_DIR]
 
-IMAGES_DIR is the folder Images/n02110958-pug of the Stanford Dogs archive, available at
-http://vision.stanford.edu/aditya86/ImageNetDogs/ (images.tar, about 750 MB).
+IMAGES_DIR is pugan/real_images by default, the folder filled by tools/download_data.py. It can also
+be the folder Images/n02110958-pug of the Stanford Dogs archive.
 
 The photos are written to pugan/normalized_v2/real with the final step of the normalisation used in
 the notebook. The image is resized to 512 pixels, cropped at the centre and compressed twice as JPEG
@@ -35,7 +35,8 @@ def normalise(path):
 
 
 def main():
-    source, out = Path(sys.argv[1]), ROOT / "pugan/normalized_v2/real"
+    source = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "pugan/real_images"
+    out = ROOT / "pugan/normalized_v2/real"
     manifest = pd.read_csv(ROOT / "pugan/results/manifest.csv")
     keys = manifest.query("arm == 'real' and origin == 'stanford'").key
     missing = [k for k in keys if not (source / f"{k}.jpg").exists()]
